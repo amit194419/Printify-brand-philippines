@@ -6,7 +6,7 @@ Status labels: **Approved** · **Recommended** · **Requires validation** · **R
 |---|---|---|---|---|
 | D-001 | 2026-11-27 | No AI image generation or credit spend in Phases 1–2 | **Approved** (founder instruction) | 0 credits used so far |
 | D-002 | 2026-11-27 | Hybrid fulfillment (local small-batch + Printify) | **Rejected by founder (2026-11-28)** | Founder chose Printify-only to avoid inventory spend |
-| D-003 | 2026-11-28 | Brand name: **HAPLOS** | **Approved** (founder) | Still to do (free): IPOPHL search and social handle check before buying domain or making a logo |
+| D-003 | 2026-11-28 | Brand name: **HAPLOS** | **Approved** (founder) | Founder reported IPOPHL search and social handles clear (2026-11-28). Domain choice pending: haplosstudio.com recommended (re-checked available 2026-11-28) |
 | D-004 | 2026-11-27 | Creative direction: A+C hybrid (Quiet Luxury × Premium Minimalism), with B's warmth for social | Recommended | |
 | D-005 | 2026-11-27 | Launch capsule: Snug Tee (hero), Snug Short, Snug Set, limited Crewneck | Recommended | No hoodies or graphic tees at launch |
 | D-006 | 2026-11-27 | Price band: tee ₱1,490–1,690, set ₱2,690 | Requires validation | Survey, field audit, supplier quotes |
