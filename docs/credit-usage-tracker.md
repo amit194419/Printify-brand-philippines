@@ -12,7 +12,9 @@ Rule: no credit-consuming action without a defined objective, an optimized promp
 
 | Date | Item | Amount (₱) | Approved by | Notes |
 |---|---|---|---|---|
-| – | None yet | 0 | – | – |
+| Before 2026-11-28 | OpenArt AI annual plan | ≈25,500 (US$440) | Founder | Paid yearly; renewal date to confirm |
+| Before 2026-11-28 | Shopify US$1 introductory plan | ≈58 | Founder | Confirm when regular billing starts and at what price |
+| 2026-11-28 | ForgeGUI | 0 | Founder | Subscription stopped |
 
 ## Free tool usage (no credits)
 
